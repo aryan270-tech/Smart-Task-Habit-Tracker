@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Task & Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>Smart Task & Habit Tracker</h1>
+
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Enter your task..." />
+      <button type="submit">Add</button>
+    </form>
+
+    <p id="error" class="error"></p>
+
+    <!-- Task Counter -->
+    <p id="counter" class="counter"></p>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="completed">Completed</button>
+      <button data-filter="pending">Pending</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
